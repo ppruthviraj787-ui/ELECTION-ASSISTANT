@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicMind AI — Advanced Election Intelligence System</title>
+    <meta name="description" content="CivicMind AI is an advanced, neutral election intelligence system. Explain, fact-check, compare candidates, and get personalized civic insights powered by AI reasoning.">
+    <meta name="keywords" content="election AI, civic intelligence, vote smart, fact check elections, candidate comparison, CivicMind">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">CivicMind <span class="logo-ai">AI</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#overview" data-section="overview">Overview</a></li>
+                <li><a href="#timeline" data-section="timeline">Timeline</a></li>
+                <li><a href="#steps" data-section="steps">Voting Steps</a></li>
+                <li><a href="#types" data-section="types">Election Types</a></li>
+                <li><a href="#faq" data-section="faq">FAQ</a></li>
+                <li><a href="#quiz" data-section="quiz">Quiz</a></li>
+                <li><a href="#civicmind" data-section="civicmind" class="nav-ai-btn">🧠 Ask AI</a></li>
+            </ul>
+            <button id="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Advanced Civic Intelligence System — Neutral &amp; Explainable
+            </div>
+            <h1><span class="gradient-text">CivicMind AI</span> — Your Election Intelligence</h1>
+            <p class="hero-subtitle">Not here to tell you <em>what</em> to think — but to help you understand <em>how</em> to think about elections. Explain, fact-check, compare, personalize.</p>
+            <div class="hero-actions">
+                <a href="#civicmind" class="btn btn-primary" id="hero-start-btn">
+                    🧠 Ask CivicMind AI
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#overview" class="btn btn-secondary" id="hero-learn-btn">
+                    📚 Start Learning
+                </a>
+            </div>
+            <div class="hero-modes">
+                <div class="mode-pill" title="Explain Mode">💡 Explain</div>
+                <div class="mode-pill" title="Personalization Mode">🎯 Personalize</div>
+                <div class="mode-pill" title="Fact-Check Mode">🔍 Fact-Check</div>
+                <div class="mode-pill" title="Comparison Mode">⚖️ Compare</div>
+                <div class="mode-pill" title="Constituency Mode">📍 Constituency</div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label">AI Modes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Voting Steps</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span>
+                    <span class="stat-label">Quiz Questions</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Foundation</span>
+                <h2>How Elections Work</h2>
+                <p class="section-desc">Elections are the cornerstone of democratic governance. Here's a high-level overview of the electoral journey.</p>
+            </div>
+            <div class="overview-grid">
+                <div class="overview-card" data-aos="fade-up" data-delay="0">
+                    <div class="card-icon" style="--accent: #6366f1;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg>
+                    </div>
+                    <h3>Voter Registration</h3>
+                    <p>Citizens register to vote by verifying their eligibility — including age, citizenship, and residency requirements. Registration can be done online, by mail, or in person.</p>
+                </div>
+                <div class="overview-card" data-aos="fade-up" data-delay="100">
+                    <div class="card-icon" style="--accent: #8b5cf6;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                    </div>
+                    <h3>Candidate Nominations</h3>
+                    <p>Political parties and independent candidates file nominations. Primaries and caucuses help parties select their nominees for the general election.</p>
+                </div>
+                <div class="overview-card" data-aos="fade-up" data-delay="200">
+                    <div class="card-icon" style="--accent: #a78bfa;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                    </div>
+                    <h3>Campaigns & Debates</h3>
+                    <p>Candidates present their platforms through rallies, advertisements, and debates. Voters research issues and evaluate candidates' positions.</p>
+                </div>
+                <div class="overview-card" data-aos="fade-up" data-delay="300">
+                    <div class="card-icon" style="--accent: #c084fc;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+                    </div>
+                    <h3>Casting Votes</h3>
+                    <p>On Election Day, voters cast their ballots at designated polling stations or through early voting and mail-in ballot options.</p>
+                </div>
+                <div class="overview-card" data-aos="fade-up" data-delay="400">
+                    <div class="card-icon" style="--accent: #e879f9;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                    </div>
+                    <h3>Counting & Results</h3>
+                    <p>Votes are counted, verified, and audited. Results are certified by election officials, and winners are officially declared.</p>
+                </div>
+                <div class="overview-card" data-aos="fade-up" data-delay="500">
+                    <div class="card-icon" style="--accent: #f472b6;">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Transition of Power</h3>
+                    <p>Elected officials take oath of office and assume their roles. A peaceful transition ensures governmental continuity and democratic legitimacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Journey</span>
+                <h2>Election Timeline</h2>
+                <p class="section-desc">Follow the election journey from start to finish. Click on each phase to learn more.</p>
+            </div>
+            <div class="timeline-wrapper">
+                <div class="timeline-progress">
+                    <div class="timeline-progress-fill" id="timeline-progress-fill"></div>
+                </div>
+                <div class="timeline-items">
+                    <div class="timeline-item active" data-phase="1">
+                        <div class="timeline-marker">
+                            <span>1</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">12-18 Months Before</div>
+                            <h3>Pre-Election Phase</h3>
+                            <div class="timeline-details">
+                                <p>The election process begins long before Election Day. Key activities include:</p>
+                                <ul>
+                                    <li>Election commission announces election schedule</li>
+                                    <li>Constituency boundaries are reviewed and finalized</li>
+                                    <li>Electoral rolls (voter lists) are prepared and updated</li>
+                                    <li>Political parties begin internal candidate selection</li>
+                                    <li>Election infrastructure and logistics planning begins</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-phase="2">
+                        <div class="timeline-marker">
+                            <span>2</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">6-12 Months Before</div>
+                            <h3>Registration & Primaries</h3>
+                            <div class="timeline-details">
+                                <p>Voter registration drives and primary elections take center stage:</p>
+                                <ul>
+                                    <li>Voter registration deadlines are publicized</li>
+                                    <li>Citizens verify and update their registration</li>
+                                    <li>Primary elections or caucuses held by parties</li>
+                                    <li>Candidates collect required signatures/endorsements</li>
+                                    <li>Party conventions finalize nominees</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-phase="3">
+                        <div class="timeline-marker">
+                            <span>3</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2-6 Months Before</div>
+                            <h3>Campaign Season</h3>
+                            <div class="timeline-details">
+                                <p>Candidates actively seek voter support through various means:</p>
+                                <ul>
+                                    <li>Candidates announce detailed policy platforms</li>
+                                    <li>Campaign rallies and town halls are organized</li>
+                                    <li>Television and digital advertising campaigns launch</li>
+                                    <li>Candidate debates are scheduled and held</li>
+                                    <li>Voter education and awareness campaigns intensify</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-phase="4">
+                        <div class="timeline-marker">
+                            <span>4</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">1-4 Weeks Before</div>
+                            <h3>Early Voting Period</h3>
+                            <div class="timeline-details">
+                                <p>Many jurisdictions offer early voting options:</p>
+                                <ul>
+                                    <li>Early voting centers open at designated locations</li>
+                                    <li>Mail-in/absentee ballots are distributed</li>
+                                    <li>Final voter registration deadlines pass</li>
+                                    <li>Polling station locations and logistics finalized</li>
+                                    <li>Election observers and monitors are deployed</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-phase="5">
+                        <div class="timeline-marker">
+                            <span>5</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Election Day</div>
+                            <h3>Voting Day</h3>
+                            <div class="timeline-details">
+                                <p>The main event — citizens exercise their right to vote:</p>
+                                <ul>
+                                    <li>Polls open at designated times (typically 7 AM - 8 PM)</li>
+                                    <li>Voters present ID and cast their ballots</li>
+                                    <li>Election monitors ensure fair process</li>
+                                    <li>Any election-day issues are addressed in real-time</li>
+                                    <li>Polls close and ballot counting begins</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-phase="6">
+                        <div class="timeline-marker">
+                            <span>6</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Days to Weeks After</div>
+                            <h3>Results & Certification</h3>
+                            <div class="timeline-details">
+                                <p>The final phase brings closure to the electoral cycle:</p>
+                                <ul>
+                                    <li>All ballots are counted, including provisional &amp; mail-in</li>
+                                    <li>Results are audited and verified by officials</li>
+                                    <li>Recounts are conducted if margins are narrow</li>
+                                    <li>Official results are certified by the election authority</li>
+                                    <li>Elected officials prepare for transition and inauguration</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section id="steps" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Action Guide</span>
+                <h2>Your Voting Journey</h2>
+                <p class="section-desc">Follow these steps to cast your vote successfully. Track your progress as you go!</p>
+            </div>
+            <div class="steps-progress-bar">
+                <div class="steps-progress-fill" id="steps-progress-fill"></div>
+                <span class="steps-progress-text" id="steps-progress-text">0 of 12 steps completed</span>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-step="1">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-1">
+                        <label for="step-check-1"></label>
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3>Check Your Eligibility</h3>
+                    <p>Confirm you meet the requirements: citizenship, age (18+), and residency in your voting jurisdiction.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Requirements vary by location. Check your local election office website.
+                    </div>
+                </div>
+                <div class="step-card" data-step="2">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-2">
+                        <label for="step-check-2"></label>
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3>Register to Vote</h3>
+                    <p>Submit your voter registration online, by mail, or at your local government office well before the deadline.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Many states allow same-day registration, but it's best to register early.
+                    </div>
+                </div>
+                <div class="step-card" data-step="3">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-3">
+                        <label for="step-check-3"></label>
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3>Verify Your Registration</h3>
+                    <p>Check your registration status online to ensure your information is correct and up to date.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Verify at least 2-3 weeks before Election Day to allow time for corrections.
+                    </div>
+                </div>
+                <div class="step-card" data-step="4">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-4">
+                        <label for="step-check-4"></label>
+                    </div>
+                    <div class="step-number">04</div>
+                    <h3>Research Candidates</h3>
+                    <p>Study candidates' platforms, voting records, and policy positions. Watch debates and read voter guides.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Look for non-partisan voter guides that present all candidates fairly.
+                    </div>
+                </div>
+                <div class="step-card" data-step="5">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-5">
+                        <label for="step-check-5"></label>
+                    </div>
+                    <div class="step-number">05</div>
+                    <h3>Know Your Ballot</h3>
+                    <p>Preview your sample ballot to understand all races and ballot measures you'll be voting on.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Ballots often include local measures — research these as well!
+                    </div>
+                </div>
+                <div class="step-card" data-step="6">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-6">
+                        <label for="step-check-6"></label>
+                    </div>
+                    <div class="step-number">06</div>
+                    <h3>Prepare Your ID</h3>
+                    <p>Gather any required identification documents. Requirements vary by state — check yours in advance.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Accepted IDs often include driver's license, passport, or state ID card.
+                    </div>
+                </div>
+                <div class="step-card" data-step="7">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-7">
+                        <label for="step-check-7"></label>
+                    </div>
+                    <div class="step-number">07</div>
+                    <h3>Choose How to Vote</h3>
+                    <p>Decide between in-person voting (Election Day or early), mail-in ballot, or absentee voting.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Early voting reduces wait times and gives you scheduling flexibility.
+                    </div>
+                </div>
+                <div class="step-card" data-step="8">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-8">
+                        <label for="step-check-8"></label>
+                    </div>
+                    <div class="step-number">08</div>
+                    <h3>Find Your Polling Station</h3>
+                    <p>Locate your assigned polling place and plan your route. Note hours of operation.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Polling locations may change between elections — always double-check!
+                    </div>
+                </div>
+                <div class="step-card" data-step="9">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-9">
+                        <label for="step-check-9"></label>
+                    </div>
+                    <div class="step-number">09</div>
+                    <h3>Go Vote!</h3>
+                    <p>Visit your polling station, present your ID, receive your ballot, and mark your choices carefully.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> If you make a mistake, ask a poll worker for a new ballot.
+                    </div>
+                </div>
+                <div class="step-card" data-step="10">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-10">
+                        <label for="step-check-10"></label>
+                    </div>
+                    <div class="step-number">10</div>
+                    <h3>Submit Your Ballot</h3>
+                    <p>Feed your completed ballot into the scanner or drop it in the designated ballot box.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Make sure you receive a confirmation receipt or "I Voted" sticker!
+                    </div>
+                </div>
+                <div class="step-card" data-step="11">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-11">
+                        <label for="step-check-11"></label>
+                    </div>
+                    <div class="step-number">11</div>
+                    <h3>Track Your Ballot</h3>
+                    <p>If you voted by mail, use your state's ballot tracking tool to confirm it was received and counted.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Some states send notifications when your ballot is processed.
+                    </div>
+                </div>
+                <div class="step-card" data-step="12">
+                    <div class="step-checkbox">
+                        <input type="checkbox" id="step-check-12">
+                        <label for="step-check-12"></label>
+                    </div>
+                    <div class="step-number">12</div>
+                    <h3>Follow the Results</h3>
+                    <p>Watch election night coverage and follow the official certification process over the following days.</p>
+                    <div class="step-tip">
+                        <strong>💡 Tip:</strong> Final certified results may take days or weeks — be patient!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Election Types Section -->
+    <section id="types" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Categories</span>
+                <h2>Types of Elections</h2>
+                <p class="section-desc">Different elections serve different purposes. Explore the main types below.</p>
+            </div>
+            <div class="types-tabs">
+                <button class="tab-btn active" data-tab="federal" id="tab-federal">Federal</button>
+                <button class="tab-btn" data-tab="state" id="tab-state">State</button>
+                <button class="tab-btn" data-tab="local" id="tab-local">Local</button>
+                <button class="tab-btn" data-tab="special" id="tab-special">Special</button>
+            </div>
+            <div class="types-content">
+                <div class="type-panel active" id="panel-federal">
+                    <div class="type-panel-grid">
+                        <div class="type-info">
+                            <h3>Federal Elections</h3>
+                            <p>Federal elections determine national leadership and representation. These are the highest-profile elections and typically see the greatest voter turnout.</p>
+                            <div class="type-details">
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">🏛️</span>
+                                    <div>
+                                        <strong>Presidential Election</strong>
+                                        <p>Held every 4 years. Citizens vote for President and Vice President through the Electoral College system.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">🏦</span>
+                                    <div>
+                                        <strong>Congressional Elections</strong>
+                                        <p>Senate (6-year terms, ⅓ up every 2 years) and House of Representatives (all 435 seats every 2 years).</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">📅</span>
+                                    <div>
+                                        <strong>Midterm Elections</strong>
+                                        <p>Held halfway through a presidential term. All House seats and ⅓ of Senate seats are contested.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="type-visual">
+                            <div class="visual-card">
+                                <div class="visual-icon">🇺🇸</div>
+                                <div class="visual-stat">538</div>
+                                <div class="visual-label">Electoral College Votes</div>
+                                <div class="visual-sub">270 needed to win</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-panel" id="panel-state">
+                    <div class="type-panel-grid">
+                        <div class="type-info">
+                            <h3>State Elections</h3>
+                            <p>State elections determine leadership and policy at the state level, impacting everything from education to infrastructure.</p>
+                            <div class="type-details">
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">⭐</span>
+                                    <div>
+                                        <strong>Governor Races</strong>
+                                        <p>Governors are elected every 4 years and serve as the chief executive of their state.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">📋</span>
+                                    <div>
+                                        <strong>State Legislature</strong>
+                                        <p>State senators and representatives create laws that directly affect residents' daily lives.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">⚖️</span>
+                                    <div>
+                                        <strong>State Ballot Measures</strong>
+                                        <p>Citizens vote directly on proposed laws, constitutional amendments, and policy questions.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="type-visual">
+                            <div class="visual-card">
+                                <div class="visual-icon">🏛️</div>
+                                <div class="visual-stat">50</div>
+                                <div class="visual-label">State Governments</div>
+                                <div class="visual-sub">Each with unique election cycles</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-panel" id="panel-local">
+                    <div class="type-panel-grid">
+                        <div class="type-info">
+                            <h3>Local Elections</h3>
+                            <p>Local elections have the most direct impact on citizens' daily lives, from school policies to road maintenance.</p>
+                            <div class="type-details">
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">🏘️</span>
+                                    <div>
+                                        <strong>Mayor & City Council</strong>
+                                        <p>Municipal leaders who manage city services, budgets, and local ordinances.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <div>
+                                        <strong>School Board</strong>
+                                        <p>Elected officials who oversee public education, curriculum, and school budgets.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">👨‍⚖️</span>
+                                    <div>
+                                        <strong>County & District Officials</strong>
+                                        <p>Sheriffs, judges, district attorneys, and other local officeholders.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="type-visual">
+                            <div class="visual-card">
+                                <div class="visual-icon">🏘️</div>
+                                <div class="visual-stat">~500K</div>
+                                <div class="visual-label">Elected Officials</div>
+                                <div class="visual-sub">Serving communities nationwide</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-panel" id="panel-special">
+                    <div class="type-panel-grid">
+                        <div class="type-info">
+                            <h3>Special Elections</h3>
+                            <p>Special elections are held outside the regular election cycle to fill vacancies or address urgent policy matters.</p>
+                            <div class="type-details">
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">🔄</span>
+                                    <div>
+                                        <strong>Vacancy Elections</strong>
+                                        <p>Called when an elected official resigns, dies, or is removed from office before their term ends.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">📝</span>
+                                    <div>
+                                        <strong>Recall Elections</strong>
+                                        <p>Citizens petition to remove an elected official before their term expires through a special vote.</p>
+                                    </div>
+                                </div>
+                                <div class="type-detail-item">
+                                    <span class="detail-icon">📊</span>
+                                    <div>
+                                        <strong>Referendum & Initiatives</strong>
+                                        <p>Special votes on specific policy questions or citizen-proposed legislation.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="type-visual">
+                            <div class="visual-card">
+                                <div class="visual-icon">⚡</div>
+                                <div class="visual-stat">~100</div>
+                                <div class="visual-label">Special Elections/Year</div>
+                                <div class="visual-sub">Across all levels of government</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Answers</span>
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-desc">Get clear answers to common questions about the election process.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" id="faq-1">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Who is eligible to vote in the United States?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>To be eligible to vote in U.S. elections, you must be a U.S. citizen, be 18 years or older on Election Day, meet your state's residency requirements, and be registered to vote. Some states have additional requirements or restrictions. Convicted felons' voting rights vary by state.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-2">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is the Electoral College and how does it work?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The Electoral College is a body of 538 electors who formally elect the President and Vice President. Each state gets electors equal to its total Congressional representation (Senators + Representatives). In most states, the candidate who wins the popular vote wins all of that state's electoral votes (winner-take-all). A candidate needs 270 electoral votes to win the presidency.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-3">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's the difference between a primary and a general election?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A <strong>primary election</strong> is held by political parties to select their candidates for the general election. Primaries can be open (any registered voter can participate) or closed (only registered party members can vote). A <strong>general election</strong> is the main election where voters choose between the nominees of all parties and independent candidates to fill government offices.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-4">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can I vote if I'm away from home on Election Day?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! You have several options: <strong>Absentee voting</strong> lets you request and submit a ballot by mail. <strong>Early voting</strong> allows you to cast your ballot in person before Election Day. <strong>Military and overseas voters</strong> can use UOCAVA provisions to vote from anywhere in the world. Check your state's specific rules and deadlines for each option.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-5">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What happens if there's a tie in the Electoral College?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>If no candidate reaches 270 electoral votes, the election moves to the House of Representatives under the 12th Amendment. Each state delegation gets one vote, and a simple majority of states (26) is needed to elect the President. The Senate would separately elect the Vice President, with each senator casting one vote.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-6">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How are voting machines and ballots kept secure?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Election security involves multiple layers: voting machines are tested and certified before each election, paper ballot backups are maintained, chain-of-custody procedures track all equipment, post-election audits verify results, and bipartisan teams of election workers oversee the entire process. Cybersecurity measures protect voter registration databases and election reporting systems.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-7">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What rights do I have at the polling station?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>As a voter, you have the right to: cast your ballot in secret, receive assistance if you have a disability, ask for a new ballot if you make a mistake, cast a provisional ballot if your eligibility is questioned, vote without intimidation, and if you're in line when polls close, you can still vote. You can also bring notes or a sample ballot to reference.</p>
+                    </div>
+                </div>
+                <div class="faq-item" id="faq-8">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What are ballot measures and propositions?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ballot measures (also called propositions or referendums) let voters decide directly on specific issues such as new laws, constitutional amendments, bond issues, or policy changes. They appear on your ballot alongside candidate races. These measures are a form of direct democracy where citizens have a direct say in legislation rather than relying solely on elected representatives.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Test Yourself</span>
+                <h2>Election Knowledge Quiz</h2>
+                <p class="section-desc">Put your election knowledge to the test! See how much you've learned.</p>
+            </div>
+            <div class="quiz-container" id="quiz-container">
+                <div class="quiz-start" id="quiz-start">
+                    <div class="quiz-start-icon">🎯</div>
+                    <h3>Ready to test your knowledge?</h3>
+                    <p>Answer 10 questions about the election process. See how you score!</p>
+                    <button class="btn btn-primary" id="quiz-start-btn">Start Quiz</button>
+                </div>
+                <div class="quiz-question-area hidden" id="quiz-question-area">
+                    <div class="quiz-header">
+                        <div class="quiz-progress-info">
+                            <span id="quiz-question-num">Question 1 of 10</span>
+                            <span id="quiz-score-display">Score: 0</span>
+                        </div>
+                        <div class="quiz-progress-bar">
+                            <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                        </div>
+                    </div>
+                    <div class="quiz-body">
+                        <h3 id="quiz-question-text"></h3>
+                        <div class="quiz-options" id="quiz-options"></div>
+                    </div>
+                    <div class="quiz-feedback hidden" id="quiz-feedback">
+                        <div class="feedback-icon" id="feedback-icon"></div>
+                        <p id="feedback-text"></p>
+                        <button class="btn btn-primary" id="quiz-next-btn">Next Question</button>
+                    </div>
+                </div>
+                <div class="quiz-results hidden" id="quiz-results">
+                    <div class="results-circle">
+                        <svg viewBox="0 0 120 120" class="results-ring">
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="url(#resultGradient)" stroke-width="8" stroke-linecap="round" id="results-ring-circle" stroke-dasharray="339.292" stroke-dashoffset="339.292"/>
+                            <defs>
+                                <linearGradient id="resultGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6366f1"/>
+                                    <stop offset="100%" style="stop-color:#a78bfa"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="results-score" id="results-score">0/10</div>
+                    </div>
+                    <h3 id="results-message"></h3>
+                    <p id="results-detail"></p>
+                    <button class="btn btn-primary" id="quiz-retry-btn">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CivicMind AI Full Section -->
+    <section id="civicmind" class="section section-dark civicmind-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🧠 AI Intelligence</span>
+                <h2>CivicMind <span class="gradient-text">AI Assistant</span></h2>
+                <p class="section-desc">Advanced, neutral, and explainable election intelligence. Auto-detects your intent — or choose a mode.</p>
+            </div>
+
+            <!-- Mode Selector -->
+            <div class="civicmind-modes" id="civicmind-modes">
+                <button class="cm-mode-btn active" data-mode="auto" id="mode-auto">
+                    <span class="cm-mode-icon">⚡</span>
+                    <span class="cm-mode-label">Auto-Detect</span>
+                </button>
+                <button class="cm-mode-btn" data-mode="explain" id="mode-explain">
+                    <span class="cm-mode-icon">💡</span>
+                    <span class="cm-mode-label">Explain</span>
+                </button>
+                <button class="cm-mode-btn" data-mode="personalize" id="mode-personalize">
+                    <span class="cm-mode-icon">🎯</span>
+                    <span class="cm-mode-label">Personalize</span>
+                </button>
+                <button class="cm-mode-btn" data-mode="factcheck" id="mode-factcheck">
+                    <span class="cm-mode-icon">🔍</span>
+                    <span class="cm-mode-label">Fact-Check</span>
+                </button>
+                <button class="cm-mode-btn" data-mode="compare" id="mode-compare">
+                    <span class="cm-mode-icon">⚖️</span>
+                    <span class="cm-mode-label">Compare</span>
+                </button>
+                <button class="cm-mode-btn" data-mode="constituency" id="mode-constituency">
+                    <span class="cm-mode-icon">📍</span>
+                    <span class="cm-mode-label">Constituency</span>
+                </button>
+            </div>
+
+            <div class="civicmind-workspace">
+                <!-- Input Panel -->
+                <div class="cm-input-panel">
+                    <div class="cm-input-header">
+                        <div class="cm-active-mode" id="cm-active-mode">
+                            <span id="cm-mode-indicator">⚡ Auto-Detect Mode</span>
+                            <span class="cm-mode-hint" id="cm-mode-hint">Type anything — CivicMind will detect your intent</span>
+                        </div>
+                    </div>
+                    <div class="cm-quick-prompts" id="cm-quick-prompts">
+                        <button class="cm-prompt-chip" data-query="Explain how EVMs work in India" data-mode="explain">💡 How do EVMs work?</button>
+                        <button class="cm-prompt-chip" data-query="Fact check: EVMs can be hacked remotely" data-mode="factcheck">🔍 EVM hacking claim</button>
+                        <button class="cm-prompt-chip" data-query="Compare BJP and Congress on healthcare" data-mode="compare">⚖️ BJP vs Congress</button>
+                        <button class="cm-prompt-chip" data-query="What is NOTA and how does it work?" data-mode="explain">💡 What is NOTA?</button>
+                        <button class="cm-prompt-chip" data-query="I care most about jobs and education" data-mode="personalize">🎯 Match my priorities</button>
+                        <button class="cm-prompt-chip" data-query="Constituency info for Mumbai North" data-mode="constituency">📍 Mumbai North</button>
+                    </div>
+                    <div class="cm-textarea-wrap">
+                        <textarea class="cm-textarea" id="cm-textarea" placeholder="Ask me anything about elections... &#10;&#10;Examples:&#10;• Explain how voting machines work&#10;• Fact-check: Mail-in ballots are fraudulent&#10;• Compare parties on healthcare &amp; economy&#10;• I care about jobs — who should I vote for?" rows="5"></textarea>
+                        <div class="cm-input-actions">
+                            <span class="cm-char-count" id="cm-char-count">0 / 500</span>
+                            <button class="cm-send-btn" id="cm-send-btn" aria-label="Analyze with CivicMind AI">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                                Analyze
+                            </button>
+                        </div>
+                    </div>
+                    <div class="cm-ethics-note">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        Strictly neutral · No endorsements · Encourages independent verification
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="cm-output-panel" id="cm-output-panel">
+                    <div class="cm-output-placeholder" id="cm-placeholder">
+                        <div class="cm-placeholder-icon">🧠</div>
+                        <h3>CivicMind AI is ready</h3>
+                        <p>Ask a question, paste a claim to fact-check, or enter your location for constituency info. CivicMind will structure its response with full reasoning.</p>
+                        <div class="cm-feature-grid">
+                            <div class="cm-feature">
+                                <span>💡</span>
+                                <strong>Explain Mode</strong>
+                                <p>Simple language + 3 key takeaways</p>
+                            </div>
+                            <div class="cm-feature">
+                                <span>🎯</span>
+                                <strong>Personalize</strong>
+                                <p>Priority → candidate alignment</p>
+                            </div>
+                            <div class="cm-feature">
+                                <span>🔍</span>
+                                <strong>Fact-Check</strong>
+                                <p>Tone analysis + verdict</p>
+                            </div>
+                            <div class="cm-feature">
+                                <span>⚖️</span>
+                                <strong>Compare</strong>
+                                <p>Side-by-side policy table</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cm-output-content hidden" id="cm-output-content">
+                        <!-- Dynamically populated -->
+                    </div>
+                    <div class="cm-loading hidden" id="cm-loading">
+                        <div class="cm-loader-brain">🧠</div>
+                        <div class="cm-loader-steps" id="cm-loader-steps">
+                            <div class="cm-loader-step active" id="lstep-1">Step 1: Understanding your intent...</div>
+                            <div class="cm-loader-step" id="lstep-2">Step 2: Selecting mode...</div>
+                            <div class="cm-loader-step" id="lstep-3">Step 3: Generating structured response...</div>
+                            <div class="cm-loader-step" id="lstep-4">Step 4: Adding explanation layer...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Chat Widget (kept for quick questions) -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle" aria-label="Open CivicMind AI chat">
+            <span class="chat-toggle-icon">🧠</span>
+            <span class="chat-badge">CivicMind</span>
+        </button>
+        <div class="chat-panel hidden" id="chat-panel">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">🧠</div>
+                    <div>
+                        <h4>CivicMind AI</h4>
+                        <span class="chat-status">Neutral · Explainable · Secure</span>
+                    </div>
+                </div>
+                <button class="chat-close" id="chat-close" aria-label="Close chat">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="chat-message bot">
+                    <div class="message-avatar">🧠</div>
+                    <div class="message-content">
+                        <p>Hi! I'm <strong>CivicMind AI</strong> — your neutral election intelligence system. I auto-detect your intent and respond in structured mode:</p>
+                        <div class="quick-actions">
+                            <button class="quick-action-btn" data-query="Explain how EVMs work" data-mode="explain">💡 Explain EVMs</button>
+                            <button class="quick-action-btn" data-query="Fact check: voting machines are rigged" data-mode="factcheck">🔍 Fact-check a claim</button>
+                            <button class="quick-action-btn" data-query="I care most about jobs and healthcare" data-mode="personalize">🎯 Match my priorities</button>
+                            <button class="quick-action-btn" data-query="Compare parties on education policy" data-mode="compare">⚖️ Compare parties</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" class="chat-input" id="chat-input" placeholder="Ask anything about elections..." autocomplete="off">
+                <button class="chat-send" id="chat-send" aria-label="Send message">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">CivicMind <span class="logo-ai">AI</span></span>
+                    <p>Empowering citizens with clarity, not influence. Not to tell you <em>what</em> to think — but <em>how</em>.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#overview">Overview</a>
+                    <a href="#timeline">Timeline</a>
+                    <a href="#steps">Voting Steps</a>
+                    <a href="#types">Election Types</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#quiz">Quiz</a>
+                    <a href="#civicmind">🧠 CivicMind AI</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>🛡️ Strictly neutral · No endorsements · Educational resource only · Always verify with your official election authority.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
